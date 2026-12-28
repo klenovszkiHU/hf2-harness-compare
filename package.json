@@ -15,7 +15,7 @@
   },
   "dependencies": {
     "express": "5.2.1",
-    "node-pg-migrate": "8.0.4",
+    "node-pg-migrate": "9.0.1",
     "pg": "8.22.0"
   }
 }
